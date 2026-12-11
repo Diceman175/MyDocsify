@@ -13,6 +13,7 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: write
+      pull-requests: write
     steps:
       - name: Checkout
         uses: actions/checkout@v6
@@ -21,7 +22,6 @@ jobs:
         uses: ./
         with:
           CREDLY_USER: 'steven-paradise' # Uses your GitHub username
-# CREDLY_USER: ${{ steven-paradise }} # Uses your GitHub username
           NUMBER_LAST_BADGES: 0 # Show last 10 badges (0 = all)
           #readme_file: 'README.md'
           #credly_username: 'sparadise@mtb.com'

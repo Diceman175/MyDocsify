@@ -32,4 +32,4 @@
   - [v4 to v5](v5-upgrade.md)
 
 * [Awesome docsify](awesome.md)
-* [Changelog](changelog.md)
+* [Changelog](CHANGELOG.md)

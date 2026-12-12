@@ -20,6 +20,7 @@
 
 ### Credly Badges
 <!--START_SECTION:badges-->
+<a href="https://www.credly.com/badges/b239edbe-d704-4b0e-8c25-24a2aaad1578" title="IBM SevOne Network Performance Management"><img src="https://images.credly.com/size/80x80/images/8708411b-8347-4e3a-aa01-5a1d7502abfe/image.png" alt="IBM SevOne Network Performance Management" width="80" height="80"></a>
 <a href="https://www.credly.com/badges/0dfcb75e-ea03-4724-9257-6e953fa5d272" title="Use Git Like A Pro"><img src="https://images.credly.com/size/80x80/images/59a5fb2e-7deb-4f5c-a458-14415483d529/9b009902-a0d9-4633-bfef-51bbb635202b.png" alt="Use Git Like A Pro" width="80" height="80"></a>
 <a href="https://www.credly.com/badges/851deede-a054-4b29-8557-da736824cacd" title="NGINX and OpenShift"><img src="https://images.credly.com/size/80x80/images/a4eddf4f-5301-4b1d-92de-351b163891b1/image.png" alt="NGINX and OpenShift" width="80" height="80"></a>
 <a href="https://www.credly.com/badges/b818e1a7-cb58-48c8-b98a-676e2d94f0da" title="CompTIA Security+ Certification"><img src="https://images.credly.com/size/80x80/images/dbb39f01-125f-45c1-885c-38ff832cc686/blob" alt="CompTIA Security+ Certification" width="80" height="80"></a>

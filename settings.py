@@ -11,7 +11,7 @@ CREDLY_USER = os.getenv("INPUT_CREDLY_USER")
 
 try:
     NUMBER_LAST_BADGES = int(os.getenv("INPUT_NUMBER_LAST_BADGES"))
-except:
+except (TypeError, ValueError):
     NUMBER_LAST_BADGES = 0
 
 CREDLY_BASE_URL = "https://www.credly.com"

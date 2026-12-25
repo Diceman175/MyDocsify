@@ -1,7 +1,8 @@
 from github import Github, GithubException
 
 from settings import REPOSITORY, GH_TOKEN, GH_API_URL, COMMIT_MESSAGE
-import sys, base64
+import sys
+import base64
 
 class GithubRepo:
     def __init__(self):

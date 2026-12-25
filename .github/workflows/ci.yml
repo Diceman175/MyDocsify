@@ -46,4 +46,4 @@ jobs:
           python -m py_compile main.py
           python -m py_compile credly.py
           python -m py_compile githubRepo.py
-          python -m py_compile test_chromedriver.py
+          python -m py_compile tests/test_chromedriver.py

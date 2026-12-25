@@ -3,11 +3,14 @@
 Test script to verify ChromeDriver setup is working correctly
 """
 
+import shutil
+import sys
+
 from selenium import webdriver
 from selenium.webdriver.chrome.options import Options
 from selenium.webdriver.chrome.service import Service
-import shutil
 from webdriver_manager.chrome import ChromeDriverManager
+
 
 def test_chromedriver():
     """Test ChromeDriver initialization"""
@@ -41,10 +44,10 @@ def test_chromedriver():
         print("✅ ChromeDriver test PASSED")
         return True
         
-    except Exception as e:
+    except Exception as e:  # noqa: BLE001 - diagnostic script: any failure means FAIL
         print(f"❌ ChromeDriver test FAILED: {e}")
         return False
 
 if __name__ == "__main__":
     success = test_chromedriver()
-    exit(0 if success else 1) 
+    sys.exit(0 if success else 1) 

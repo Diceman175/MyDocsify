@@ -30,7 +30,7 @@ RUN chmod +x ./setup_chrome.sh
 RUN ./setup_chrome.sh
 
 # Test ChromeDriver before running main app
-RUN python3 test_chromedriver.py
+RUN python3 tests/test_chromedriver.py
 
 RUN ls -la
 

@@ -24,7 +24,7 @@ It authenticates with `GH_TOKEN` (default `${{ github.token }}`). `githubRepo.py
 Run `python3 credly.py` by itself. It prints the generated markdown and writes it to `test.md`; it does not touch GitHub.
 
 **Why does the Docker/Chromium step sometimes fail?**
-`credly.py` and `test_chromedriver.py` prefer a system `chromedriver` on `PATH` and otherwise download one via `webdriver_manager`. A mismatch between the installed Chromium and the driver, or a container without Chrome, causes the initialization fallback chain to run. `test_chromedriver.py` exists specifically to isolate this: it loads a page and exits 0/1.
+`credly.py` and `tests/test_chromedriver.py` prefer a system `chromedriver` on `PATH` and otherwise download one via `webdriver_manager`. A mismatch between the installed Chromium and the driver, or a container without Chrome, causes the initialization fallback chain to run. `tests/test_chromedriver.py` exists specifically to isolate this: it loads a page and exits 0/1.
 
 **Why does the weather sample show an error or no results?**
 `Weather/weather-app/src/scripts/script.js` has a placeholder API key `YOUR_API_KEY` and fetches a fixed list of five cities, so without a real key the fetch fails and it prints `Error fetching weather data.` It does not use the five text inputs.

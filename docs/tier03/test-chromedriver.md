@@ -1,6 +1,6 @@
 > **First draft.** Written by qwen/qwen3.8-27b on 2026-11-10 without governance rules and not yet verified. The sp-document-by-tiers pass replaces this note. Record: docs/tier10/first-draft-handoff.md.
 
-# `test_chromedriver.py`
+# `tests/test_chromedriver.py`
 
 A standalone diagnostic script that verifies the headless Chrome/ChromeDriver setup works in the current environment (for example inside the action's Docker image). It is not imported by `main.py`; it is a manual troubleshooting tool.
 

@@ -1,8 +1,10 @@
+import base64
+import sys
+
 from github import Github, GithubException
 
-from settings import REPOSITORY, GH_TOKEN, GH_API_URL, COMMIT_MESSAGE
-import sys
-import base64
+from settings import COMMIT_MESSAGE, GH_API_URL, GH_TOKEN, REPOSITORY
+
 
 class GithubRepo:
     def __init__(self):
@@ -20,7 +22,7 @@ class GithubRepo:
             sys.exit(1)
         try:
             self.contents_repo = self.repo.get_readme()
-        except Exception:
+        except Exception:  # noqa: BLE001 - any readme fetch failure is fatal and reported
             print(
                 "The readme cannot be obtained!"
             )

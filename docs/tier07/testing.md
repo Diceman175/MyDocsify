@@ -18,9 +18,9 @@ Triggers: `pull_request` and `workflow_dispatch` (not pushes to `main`). Two job
 
 - Sets up Python 3.12 via `actions/setup-python@v5`.
 - Installs `ruff` (after upgrading pip) and runs `ruff check . --select E9,F63,F7,F82` — the critical rule set: syntax errors (E9), undefined names (F82), and related fatal lint issues. It is deliberately a low-noise gate, not a full style pass.
-- Runs a compile smoke test: `python -m py_compile` on `settings.py`, `main.py`, `credly.py`, `githubRepo.py` and `test_chromedriver.py`. This catches syntax errors but does not import the modules, so it does not exercise the network code or the dependency imports.
+- Runs a compile smoke test: `python -m py_compile` on `settings.py`, `main.py`, `credly.py`, `githubRepo.py` and `tests/test_chromedriver.py`. This catches syntax errors but does not import the modules, so it does not exercise the network code or the dependency imports.
 
-## Standalone driver test (`test_chromedriver.py`)
+## Standalone driver test (`tests/test_chromedriver.py`)
 
 A manual script, not run by CI: it verifies ChromeDriver starts and can load a page (see `tier03/test-chromedriver.md`). Exits 0 on success, 1 on failure. Use it to isolate Chromium/driver problems before blaming the scraper.
 

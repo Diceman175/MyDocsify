@@ -41,7 +41,7 @@
 
 Chrome options: new headless mode, `--no-sandbox`, `--disable-dev-shm-usage`, `--disable-gpu`, `--disable-software-rasterizer`, background-timer and occluded-window throttling disabled, `--disable-features=TranslateUI`, `--disable-ipc-flooding-protection`, `--window-size=1920,1080`, `--remote-debugging-port=9222`, a Chrome 137 desktop user-agent, `--log-level=3`, `--silent`.
 
-Driver resolution: prefer a system `chromedriver` found with `shutil.which("chromedriver")`; otherwise `Service(ChromeDriverManager().install())`; if that also fails, a final fallback to `webdriver.Chrome(options=...)`; if all fail, the exception is raised. `test_chromedriver.py` exercises the same resolution path for diagnosis.
+Driver resolution: prefer a system `chromedriver` found with `shutil.which("chromedriver")`; otherwise `Service(ChromeDriverManager().install())`; if that also fails, a final fallback to `webdriver.Chrome(options=...)`; if all fail, the exception is raised. `tests/test_chromedriver.py` exercises the same resolution path for diagnosis.
 
 ## Standalone use
 

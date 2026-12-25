@@ -32,7 +32,7 @@ The repository's own `.github/workflows/update-badges.yml` does exactly this (in
 ## Exploring the scraper standalone
 
 - `python3 credly.py` runs the scraper alone: it fetches, sorts and prints the badge markdown, then writes it to `test.md` in the working directory.
-- `python3 test_chromedriver.py` checks that ChromeDriver can start and load a page; it exits 0 on success, 1 on failure. Useful for debugging container/Chromium problems.
+- `python3 tests/test_chromedriver.py` checks that ChromeDriver can start and load a page; it exits 0 on success, 1 on failure. Useful for debugging container/Chromium problems.
 
 ## Using the Docsify site
 

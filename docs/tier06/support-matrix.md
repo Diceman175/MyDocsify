@@ -12,7 +12,7 @@ What the code and CI actually pin or depend on:
 | `actions/checkout` | v6 | both workflows |
 | `actions/setup-python` | v5 | `ci.yml` |
 | `DavidAnson/markdownlint-cli2-action` | v18 | `ci.yml` |
-| Chrome (scraper) | headless "new" mode; user-agent string Chrome 137; driver from system `chromedriver` or `webdriver_manager` | `credly.py`, `test_chromedriver.py` |
+| Chrome (scraper) | headless "new" mode; user-agent string Chrome 137; driver from system `chromedriver` or `webdriver_manager` | `credly.py`, `tests/test_chromedriver.py` |
 | Docsify (site) | v4 via CDN (`docsify@4`) | `index.html` |
 | GitHub API | `https://api.github.com` default, configurable for Enterprise | `action.yml` `GH_API_URL` |
 | Compose file format | version `3.8` | `docker-compose.yml` |

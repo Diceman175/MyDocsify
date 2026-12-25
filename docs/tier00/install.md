@@ -28,7 +28,7 @@ The README also documents re-pointing the stable tag when the action should move
 
 `main.py` is the entry point. Its imports show the Python dependencies: `requests`, `bs4` (BeautifulSoup), `lxml`, `selenium`, `webdriver_manager` and the `github` package (PyGithub). Set the environment variables documented in `tier00/configuration.md` (`INPUT_GH_TOKEN`, `INPUT_REPOSITORY`, and so on) and run `python3 main.py`.
 
-`credly.py` and `test_chromedriver.py` can also be run on their own (both have `__main__` blocks); they are scraper and driver diagnostics rather than installable products.
+`credly.py` and `tests/test_chromedriver.py` can also be run on their own (both have `__main__` blocks); they are scraper and driver diagnostics rather than installable products.
 
 ## Docker
 

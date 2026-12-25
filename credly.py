@@ -1,8 +1,9 @@
-from bs4 import BeautifulSoup
-import time
-import requests
 import shutil
+import time
 from urllib.parse import urlparse
+
+import requests
+from bs4 import BeautifulSoup
 from selenium import webdriver
 from selenium.webdriver.chrome.options import Options
 from selenium.webdriver.chrome.service import Service
@@ -55,7 +56,7 @@ class Credly:
             driver = webdriver.Chrome(service=service, options=chrome_options)
             print("ChromeDriver initialized successfully")
             return driver
-        except Exception as e:
+        except Exception as e:  # noqa: BLE001 - any driver start failure falls through to the fallback
             print(f"Failed to initialize Chrome WebDriver: {e}")
             print("Trying fallback method without webdriver-manager...")
             try:
@@ -95,7 +96,7 @@ class Credly:
             finally:
                 driver.quit()
                 
-        except Exception as e:
+        except Exception as e:  # noqa: BLE001 - any Selenium failure falls back to requests
             print(f"Selenium failed: {e}")
             print("Trying fallback method with requests...")
             
@@ -110,7 +111,7 @@ class Credly:
                 
                 return html_content
                 
-            except Exception as fallback_error:
+            except Exception as fallback_error:  # noqa: BLE001 - last fallback: report and return None
                 print(f"Fallback method also failed: {fallback_error}")
                 return None
 
@@ -236,7 +237,7 @@ class Credly:
         ]
         
         for badge_class in possible_badge_classes:
-            badges = soup.find_all("div", {"class": lambda x: x and badge_class in x})
+            badges = soup.find_all("div", {"class": lambda x, wanted=badge_class: x and wanted in x})
             if badges:
                 print(f"Found {len(badges)} badges using class: {badge_class}")
                 return badges
@@ -286,10 +287,8 @@ class Credly:
             
         # Use HTML img tags with explicit size instead of markdown image syntax
         return "\n".join(
-            map(
-                lambda it: f'<a href="{it["href"]}" title="{it["title"]}"><img src="{it["img"]}" alt="{it["title"]}" width="80" height="80"></a>',
-                valid_badges,
-            )
+            f'<a href="{it["href"]}" title="{it["title"]}"><img src="{it["img"]}" alt="{it["title"]}" width="80" height="80"></a>'
+            for it in valid_badges
         )
 
     def get_markdown(self):

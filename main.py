@@ -1,7 +1,8 @@
 import re
-from settings import START_COMMENT, END_COMMENT, LIST_REGEX
+
 from credly import Credly
 from githubRepo import GithubRepo
+from settings import END_COMMENT, LIST_REGEX, START_COMMENT
 
 
 def generate_new_readme(md_badges, readme):

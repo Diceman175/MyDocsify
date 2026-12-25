@@ -21,7 +21,7 @@ The files present in this repository (as listed in the run inventory):
 ├── credly.py                   # Credly scraper (Credly class)
 ├── githubRepo.py               # GitHub API wrapper (GithubRepo class)
 ├── settings.py                 # env-var configuration + section markers
-├── test_chromedriver.py        # standalone driver diagnostic
+├── tests/test_chromedriver.py  # standalone driver diagnostic
 ├── action.yml                  # GitHub Action definition (docker)
 ├── docker-compose.yml          # local compose wrapper for main.py
 ├── index.html                  # Docsify site entry point
@@ -40,7 +40,7 @@ The files present in this repository (as listed in the run inventory):
 
 ## Grouping
 
-- **The action (code):** `main.py`, `credly.py`, `githubRepo.py`, `settings.py`, `action.yml`, `docker-compose.yml`, `test_chromedriver.py`, and the two workflows under `.github/workflows/`.
+- **The action (code):** `main.py`, `credly.py`, `githubRepo.py`, `settings.py`, `action.yml`, `docker-compose.yml`, `tests/test_chromedriver.py`, and the two workflows under `.github/workflows/`.
 - **The Docsify site (content):** `index.html`, `_navbar.md`, `_sidebar.md`, `README.md` and the loose markdown pages.
 - **The weather sample (content/code):** everything under `Weather/weather-app/`.
 

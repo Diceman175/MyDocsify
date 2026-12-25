@@ -10,9 +10,9 @@
 
 ## Chrome / chromedriver
 
-- The scraper needs a Chromium browser plus a matching `chromedriver`. `credly.py`/`test_chromedriver.py` resolve the driver as: system `chromedriver` on `PATH` → `webdriver-manager` download → bare `webdriver.Chrome`.
+- The scraper needs a Chromium browser plus a matching `chromedriver`. `credly.py`/`tests/test_chromedriver.py` resolve the driver as: system `chromedriver` on `PATH` → `webdriver-manager` download → bare `webdriver.Chrome`.
 - The Docker image (built from the `Dockerfile`, not in inventory) is where Chromium is provided for CI; the user-agent string in the options targets Chrome 137, which hints at the intended browser generation.
-- Local development of the scraper is practical: `python3 credly.py` previews output and writes `test.md`; `python3 test_chromedriver.py` verifies the driver.
+- Local development of the scraper is practical: `python3 credly.py` previews output and writes `test.md`; `python3 tests/test_chromedriver.py` verifies the driver.
 
 ## Docker / Compose
 
